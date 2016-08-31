@@ -1,0 +1,1 @@
+Class diagram for Chat application shows the static view of objects, its attributes and methods. 
