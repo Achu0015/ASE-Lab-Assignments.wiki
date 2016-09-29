@@ -55,6 +55,10 @@ The validation for registration page, minimum character for "Your name" field is
 
 ![](https://github.com/Achu0015/ASE-Lab-Assignments/blob/master/Lab5/Documentation/Screen%20shots/10.name%20field%20length.png)
 
+Test cases are shown below:
+
+![](https://github.com/Achu0015/ASE-Lab-Assignments/blob/master/Lab5/Documentation/Screen%2520shots/Test%20cases.PNG)
+
 Email validation
 
 ![](https://github.com/Achu0015/ASE-Lab-Assignments/blob/master/Lab5/Documentation/Screen%20shots/email%20validation.png)
